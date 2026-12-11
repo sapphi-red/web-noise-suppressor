@@ -11,8 +11,8 @@
     "@sapphi-red/web-noise-suppressor": "workspace:*"
   },
   "devDependencies": {
-    "@typescript/lib-dom": "npm:@types/web@^0.0.360",
-    "vite": "^8.3.6",
-    "wrangler": "^4.157.0"
+    "@typescript/lib-dom": "npm:@types/web@^0.0.369",
+    "vite": "^8.4.2",
+    "wrangler": "^4.173.1"
   }
 }
